@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "1022767460030",
+    "project_id": "service-app-c9a6e",
+    "storage_bucket": "service-app-c9a6e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022767460030:android:f6d96bc17a7c911dd278ef",
+        "android_client_info": {
+          "package_name": "com.sevenarrowin.DairyService"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022767460030-83iemf2brr73o4sndqs3bnaoumvbqpe1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sevenarrowin.DairyService",
+            "certificate_hash": "44e99a8db01e596af567bb49140605b51850bda9"
+          }
+        },
+        {
+          "client_id": "1022767460030-mfrdc2ra32t1n1ffbhq3n0gmsm8qjhbt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sevenarrowin.DairyService",
+            "certificate_hash": "682ebae063b1cb00b87c2d0b678641adf15f4802"
+          }
+        },
+        {
+          "client_id": "1022767460030-o2dr454i861e95aqile3oi1v7kl7rkvr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbyFlAhyF_xy5h1ngcKYusx3_WIYc026c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022767460030-o2dr454i861e95aqile3oi1v7kl7rkvr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

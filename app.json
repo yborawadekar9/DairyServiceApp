@@ -1,0 +1,36 @@
+{
+  
+    "name": "DairyServiceApp",
+    "slug": "DairyService",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/NewLogo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/vector2.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/NewLogo.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.sevenarrowin.DairyService",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  
+}

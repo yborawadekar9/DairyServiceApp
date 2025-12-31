@@ -1,0 +1,51 @@
+export const SansthaArray = [
+    {
+        id: 1,
+        name: 'Sanstha1',
+        address: 'Sanstha Address 1',
+        completed: 1,
+        dateReceived: "12/11/2022",
+    },
+    {
+        id: 2,
+        name: 'Sanstha2',
+        address: 'Sanstha Address 2',
+        completed: 0,
+        dateReceived: "08/11/2022",
+    },
+    {
+        id: 3,
+        name: 'Sanstha3',
+        address: 'Sanstha Address 3',
+        completed: 1,
+        dateReceived: "12/10/2022",
+    },
+    {
+        id: 4,
+        name: 'Sanstha4',
+        address: 'Sanstha Address 4',
+        completed: 0,
+        dateReceived: "30/10/2022",
+    },
+    {
+        id: 5,
+        name: 'Sanstha5',
+        address: 'Sanstha Address 5',
+        completed: 1,
+        dateReceived: "05/11/2022",
+    },
+    {
+        id: 6,
+        name: 'Sanstha6',
+        address: 'Sanstha Address 6',
+        completed: 0,
+        dateReceived: "11/11/2022",
+    },
+    {
+        id: 7,
+        name: 'Sanstha7',
+        address: 'Sanstha Address 7',
+        completed: 0,
+        dateReceived: "12/10/2022",
+    },
+]
